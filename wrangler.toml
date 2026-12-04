@@ -1,0 +1,12 @@
+name = "fine-tour-travels"
+main = "src/worker.js"
+compatibility_date = "2026-12-04"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[r2_buckets]]
+binding = "GALLERY_BUCKET"
+bucket_name = "fine-tour-travels-gallery"
